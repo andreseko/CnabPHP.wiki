@@ -39,7 +39,7 @@ codigo_convenio:
   picture: '9(9)'
 ```
 
-Você pode conferir detalhes sobre a edição dos arquivos Yaml olhando o projeto [andersondanilo/cnab_yaml](https://github.com/andersondanilo/cnab_yaml)
+Você pode conferir detalhes sobre a edição dos arquivos Yaml olhando o projeto [andreseko/cnab_yaml](https://github.com/andreseko/cnab_yaml)
 
 ### Como testar?
 Os testes unitários são feitos com PHPUnit e costumam usar um arquivo de retorno como exemplo. Você pode procurar um arquivo de retorno do seu banco no google e realizar um teste unitário que confirme que os campos estão sendo identificados corretamente. Já para as remessas, é necessário gerar um arquivo de exemplo e enviar para a homologação do seu banco.
